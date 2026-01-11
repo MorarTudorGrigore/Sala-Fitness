@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sala Fitness", "Sala Fitness.csproj", "{F9196828-28E1-4291-AC1C-F08481693AA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalaFitness.Mobile", "..\SalaFitness.Mobile\SalaFitness.Mobile.csproj", "{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9196828-28E1-4291-AC1C-F08481693AA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9196828-28E1-4291-AC1C-F08481693AA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9196828-28E1-4291-AC1C-F08481693AA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9196828-28E1-4291-AC1C-F08481693AA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A45E2C5A-F770-4ABB-A4F5-41EC7C1707AD}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41450E85-C55F-4F17-84FB-9BCCCC709481}
+	EndGlobalSection
+EndGlobal
